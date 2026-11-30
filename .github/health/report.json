@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bangla-prompt-injection",
     "url": "https://github.com/TasnimPuc/bangla-prompt-injection",
-    "generated": "2026-11-27T15:41Z",
+    "generated": "2026-11-30T04:40Z",
     "window_days": 90,
     "description": "Detects prompt-injection attacks in Bangla, Banglish & code-mixed text \u2014 mDeBERTa-v3 trained on translated/transliterated deepset/prompt-injections + native red-team prompts, with a FastAPI guard middleware and Gradio demo.",
     "topics": [
@@ -22,10 +22,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-26T05:12:55Z",
-    "pushed": "2026-11-27T15:41:11Z",
-    "days_since_push": 0.0,
-    "commits_window": 3,
-    "commits_year": 3,
+    "pushed": "2026-11-27T16:02:53Z",
+    "days_since_push": 2.53,
+    "commits_window": 9,
+    "commits_year": 9,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -33,7 +33,7 @@
     "top_authors": [
       [
         "tasnimpuc",
-        3
+        8
       ]
     ],
     "community": {
@@ -56,8 +56,8 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 2,
-    "ci_success_rate": 0.0,
+    "ci_runs": 10,
+    "ci_success_rate": 0.2,
     "releases": 0,
     "last_release": null,
     "days_since_release": null,
@@ -65,11 +65,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 46,
+    "score": 50,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 17.5,
+        "score": 20.9,
         "max": 25
       },
       "community": {
@@ -81,7 +81,7 @@
         "max": 20
       },
       "ci": {
-        "score": 6.0,
+        "score": 7.2,
         "max": 15
       },
       "releases": {
@@ -96,7 +96,7 @@
     "findings": [
       {
         "severity": "medium",
-        "text": "CI success rate on default branch only 0%."
+        "text": "CI success rate on default branch only 20%."
       },
       {
         "severity": "low",
