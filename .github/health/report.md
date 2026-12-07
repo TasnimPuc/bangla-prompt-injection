@@ -1,21 +1,22 @@
 # Repo health: [TasnimPuc/bangla-prompt-injection](https://github.com/TasnimPuc/bangla-prompt-injection)
 
-**Score 50/100 · grade D**  
-![health](https://img.shields.io/badge/health-50%2F100-orange)  
-_2026-11-30T04:40Z · window 90 days · 21 API calls_
+**Score 51/100 · grade D**  
+![health](https://img.shields.io/badge/health-51%2F100-orange)  
+_2026-12-07T04:39Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 20.9/25 | `████████░░` |
+| Activity | 21.2/25 | `████████░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
-| CI & dependency updates | 7.2/15 | `█████░░░░░` |
+| CI & dependency updates | 7.6/15 | `█████░░░░░` |
 | Releases | 0/10 | `░░░░░░░░░░` |
 | Bus factor | 2/10 | `██░░░░░░░░` |
 
 ## Findings
 
-- 🟠 CI success rate on default branch only 20%.
+- 🟠 CI success rate on default branch only 27%.
+- 🟠 Bus factor 1: one person made most commits this year.
 - 🟡 Missing contributing.
 - 🟡 Missing code of conduct.
 - 🟡 Missing issue template.
@@ -30,8 +31,8 @@ _2026-11-30T04:40Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | Jupyter Notebook · MIT |
-| Days since last push | 2.53 |
-| Commits (90 d / 365 d) | 9 / 9 |
+| Days since last push | 7.0 |
+| Commits (90 d / 365 d) | 10 / 10 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -39,7 +40,7 @@ _2026-11-30T04:40Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 10 runs) | 2 · 20% |
+| Workflows · CI success (last 11 runs) | 2 · 27% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 
